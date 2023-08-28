@@ -4,5 +4,6 @@
 | RA: 22221002-3 | RA: 22221036-1 |
 
 ## Álvaro Coelho Jesus
+Estudante do curso de Ciência da Computação no Centro Universitário FEI, engajado e curioso para aprender as tecnologias do mercado. 
 
 ## Vinicius Alves Pedro
