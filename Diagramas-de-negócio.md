@@ -1,6 +1,6 @@
 # Cadastro de usuários
 Cliente deseja se cadastrar na plataforma
-![image](https://github.com/AlvarocJesus/back-iwaste/assets/58888859/94d22ac0-8128-4dba-a5b1-9fcd5f6cb490)
+![image](https://github.com/AlvarocJesus/back-iwaste/assets/58888859/40a3f00d-e1ac-461e-87d7-b61cb8da4e54)
 <img src="https://github.com/AlvarocJesus/back-iwaste/assets/58888859/f4872186-6422-431e-a02f-49228bb8c1e0" width="1000" height="500">
 
 # Solicitação de compra
