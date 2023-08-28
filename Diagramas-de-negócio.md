@@ -1,7 +1,7 @@
 # Cadastro de usuários
 Cliente deseja se cadastrar na plataforma
-![image](https://github.com/AlvarocJesus/back-iwaste/assets/58888859/b9bb2b61-f142-4230-a93d-7d1d7250155e)
-<img src="https://github.com/AlvarocJesus/back-iwaste/assets/58888859/b9bb2b61-f142-4230-a93d-7d1d7250155e" width="1000" height="500">
+![image](https://github.com/AlvarocJesus/back-iwaste/assets/58888859/94d22ac0-8128-4dba-a5b1-9fcd5f6cb490)
+<img src="https://github.com/AlvarocJesus/back-iwaste/assets/58888859/f4872186-6422-431e-a02f-49228bb8c1e0" width="1000" height="500">
 
 # Solicitação de compra
 Cliente deseja comprar em um mercado
