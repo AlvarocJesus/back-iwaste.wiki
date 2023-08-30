@@ -1,1 +1,0 @@
-Aluno de Ciência da Computação pelo Centro Universitário FEI, com experiencia em Comunicação e Marketing, além de prática em desenvolvimento de algoritmos nas linguagens Python, C e Java, e suas aplicações em interface gráfica, banco de dados, e orientação a objetos.
