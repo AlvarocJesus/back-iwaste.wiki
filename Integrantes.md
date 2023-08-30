@@ -7,3 +7,4 @@
 Estudante do curso de Ciência da Computação no Centro Universitário FEI, engajado e curioso para aprender as tecnologias do mercado. 
 
 ## Vinicius Alves Pedro
+Aluno de Ciência da Computação pelo Centro Universitário FEI, com experiencia em Comunicação e Marketing, e prática em desenvolvimento de algoritmos nas linguagens Python, C e Java, e suas aplicações em interface gráfica, banco de dados, e orientação a objetos.
