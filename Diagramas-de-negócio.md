@@ -4,7 +4,7 @@ Cliente deseja se cadastrar na plataforma<br>
 
 # Solicitação de compra
 Cliente deseja comprar em um mercado
-![Solicitacao Compra](https://github.com/AlvarocJesus/back-iwaste/blob/master/.github/assets/Solicita%C3%A7%C3%A3o_Compra_1.png)
+![Solicitacao Compra](https://github.com/AlvarocJesus/back-iwaste/blob/master/.github/assets/Solicita%C3%A7%C3%A3o_Compra_1.1.png)
 
 # Cadastro Mercado
 Mercado deseja se cadastrar na plataforma<br>
