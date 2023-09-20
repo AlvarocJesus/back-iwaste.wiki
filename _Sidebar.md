@@ -12,3 +12,7 @@
 
 - [Protótipo Álvaro](https://github.com/AlvarocJesus/back-iwaste/wiki/Prot%C3%B3tipo-%C3%81lvaro)
 - [Protótipo Vinicius](https://github.com/AlvarocJesus/back-iwaste/wiki/Prot%C3%B3tipo-Vinicius-Alves)
+
+***
+
+- [Diagrama de casos de uso](https://github.com/AlvarocJesus/back-iwaste/wiki/Diagramas-de-Casos-de-Uso)
