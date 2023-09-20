@@ -16,3 +16,4 @@
 ***
 
 - [Diagrama de casos de uso](https://github.com/AlvarocJesus/back-iwaste/wiki/Diagramas-de-Casos-de-Uso)
+- [Dicionário de Casos de uso](https://github.com/AlvarocJesus/back-iwaste/wiki/Dicionário-de-Casos-de-uso)
