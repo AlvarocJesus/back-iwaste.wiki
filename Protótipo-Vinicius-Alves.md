@@ -1,1 +1,1 @@
-![](https://github.com/AlvarocJesus/back-iwaste/blob/master/.github/assets/protipos/Nanaki/Screenshot_4.png)
+![](https://github.com/AlvarocJesus/back-iwaste/blob/master/.github/assets/kitVinicius.png)
