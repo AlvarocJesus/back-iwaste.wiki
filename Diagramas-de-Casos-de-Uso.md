@@ -1,1 +1,1 @@
-![](https://github.com/AlvarocJesus/back-iwaste/blob/ebd418ff13091e51616195d1f72495e451f62f9f/.github/assets/casosdeuso.drawio.png)
+![](https://github.com/AlvarocJesus/back-iwaste/blob/master/.github/assets/DiagramaCasosDeUso.drawio.png)
