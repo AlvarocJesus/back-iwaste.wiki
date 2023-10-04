@@ -21,4 +21,4 @@
 ***
 
 - [Especificação CSU001](https://github.com/AlvarocJesus/back-iwaste/wiki/Especifica%C3%A7%C3%A3o-CSU0001-%7C-Realiza-Cadastro)
-- [Especificação CSU002](https://github.com/AlvarocJesus/back-iwaste/wiki/Especifica%C3%A7%C3%A3o-CSU002-%7C-Pedido-de-Compra-Realiza-Cadastro)
+- [Especificação CSU002](https://github.com/AlvarocJesus/back-iwaste/wiki/Especifica%C3%A7%C3%A3o-CSU002-%7C-Pedido-de-Compra)
