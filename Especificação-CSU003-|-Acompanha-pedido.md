@@ -14,6 +14,13 @@
 3. Comprador monitora localização do seu pedido.
 ```
 
+## Fluxo alternativo:
+```
+1. Mercado após finalizar a separação do pedido, sinaliza ao Iwaste que o pedido foi enviado para a entrega.
+2. Iwaste notifica o comprador que o pedido foi enviado para a entrega.
+3. Comprador não consegue monitorar a localização do seu pedido.
+```
+
 ## Fluxo incorreto:
 ```
 1. Mercado após finalizar a separação do pedido, não notifica que o pedido saiu para a entrega.
