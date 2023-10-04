@@ -20,4 +20,4 @@
 
 ***
 
-- [Especificações](https://github.com/AlvarocJesus/back-iwaste/wiki/Especifica%C3%A7%C3%B5es)
+- [Especificação CSU0001](https://github.com/AlvarocJesus/back-iwaste/wiki/Especifica%C3%A7%C3%A3o-CSU0001-%7C-Realiza-Cadastro)
