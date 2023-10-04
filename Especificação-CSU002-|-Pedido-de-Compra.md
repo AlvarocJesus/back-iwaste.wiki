@@ -4,8 +4,8 @@
 | Sumário           | Realiza solicitação de produtos.                                                  |
 | Pré-Condições    | O sistema deve exibir a busca por mercados próximos, e por produtos desejados pelo comprador.          |
 | Pós-Condições     | O sistema armazena os dados da compra. |
-| Ponto de Inclusão | Não existe ponto de inclusão                                                  |
-| Ponto de Extensão | Não existe ponto de extensão                                                  |
+| Ponto de Inclusão | Não existe ponto de inclusão.                                                  |
+| Ponto de Extensão | Não existe ponto de extensão.                                                  |
 
 ## Fluxo Principal:
 ```
