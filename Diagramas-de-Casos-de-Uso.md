@@ -1,1 +1,1 @@
-![](https://github.com/AlvarocJesus/back-iwaste/blob/master/.github/assets/casosdeuso2.drawio.png)
+![](https://github.com/AlvarocJesus/back-iwaste/blob/master/.github/assets/csu.drawio%20(1).png?raw=true)
