@@ -20,9 +20,9 @@
 
 ***
 
-- [Especificação CSU001](https://github.com/AlvarocJesus/back-iwaste/wiki/Especifica%C3%A7%C3%A3o-CSU0001-%7C-Realiza-Cadastro)
-- [Especificação CSU002](https://github.com/AlvarocJesus/back-iwaste/wiki/Especifica%C3%A7%C3%A3o-CSU001-%7C-Solicitar-Pedido)
-- [Especificação CSU003](https://github.com/AlvarocJesus/back-iwaste/wiki/Especifica%C3%A7%C3%A3o-CSU003-%7C-Acompanha-pedido)
+- [Especificação CSU001](https://github.com/AlvarocJesus/back-iwaste/wiki/Especifica%C3%A7%C3%A3o-CSU001-%7C-Solicitar-Pedido)
+- [Especificação CSU002](https://github.com/AlvarocJesus/back-iwaste/wiki/Especifica%C3%A7%C3%A3o-CSU002-%7C-Acompanhar-pedido)
+- [Especificação CSU003]()
 - [Especificação CSU00]()
 - [Especificação CSU00]()
 - [Especificação CSU00]()
