@@ -26,6 +26,5 @@
 - [Especificação CSU004](https://github.com/AlvarocJesus/back-iwaste/wiki/Especifica%C3%A7%C3%A3o-CSU004-%7C-Disponibilizar-Cat%C3%A1logo-dos-Produtos)
 - [Especificação CSU005](https://github.com/AlvarocJesus/back-iwaste/wiki/Especifica%C3%A7%C3%A3o-CSU005-%7C-Aceitar-Pedido)
 - [Especificação CSU006](https://github.com/AlvarocJesus/back-iwaste/wiki/Especifica%C3%A7%C3%A3o-CSU006-%7C-Registrar-produtos-do-pedido)
-- [Especificação CSU007]()
 
 ***
