@@ -1,5 +1,6 @@
 |                   | CSU002 - Acompanhar pedido                                                    |
 | ----------------- | ----------------------------------------------------------------------------- |
+| Feito por         | Álvaro Coelho Jesus                                                           |
 | Atores            | Comprador                                                                     |
 | Sumário           | Acompanhamento da atualização do status do pedido                             |
 | Pré-Requisitos    | Aprovação do pagamento do pedido                                              |
