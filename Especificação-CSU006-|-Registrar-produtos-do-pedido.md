@@ -1,5 +1,6 @@
 |                   | CSU006 - Registrar Produtos do Pedido                                         |
 | ----------------- | ----------------------------------------------------------------------------- |
+| Feito por         | Álvaro Coelho Jesus                                                           |
 | Atores            | Mercado.                                                                      |
 | Sumário           | Mercado registra os produtos do pedido.                                       |
 | Pré-Requisitos    | Pedido ter sido aceito pelo mercado.                                          |
