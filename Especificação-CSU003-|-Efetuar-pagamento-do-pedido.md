@@ -1,5 +1,6 @@
 |                   | CSU003 - Efetuar Pagamento do Pedido                                          |
 | ----------------- | ----------------------------------------------------------------------------- |
+| Feito Por         | Vinicius Alves Pedro                                                          |
 | Atores            | Comprador, Gateway de Pagamento.                                              |
 | Sumário           | Comprador conclui o pagamento do pedido.                                      |
 | Pré-Requisitos    | Não existe Pré-Requisitos.                                                    |
