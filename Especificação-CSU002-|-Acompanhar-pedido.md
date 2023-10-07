@@ -1,7 +1,7 @@
 |                   | CSU002 - Acompanhar pedido                                                    |
 | ----------------- | ----------------------------------------------------------------------------- |
 | Atores            | Comprador                                                                     |
-| Sumário           | Acompanhamento do trajeto da entrega do pedido                                |
+| Sumário           | Acompanhamento da atualização do status do pedido                             |
 | Pré-Requisitos    | Aprovação do pagamento do pedido                                              |
 | Pós Condições     | Não existe pós condições                                                      |
 | Ponto de Inclusão | Não existe ponto de inclusão                                                  |
