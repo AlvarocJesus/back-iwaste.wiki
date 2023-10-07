@@ -1,6 +1,6 @@
 |                   | CSU001 - Solicitar Pedido                                                                    |
-| Feito Por         | Vinicius Alves Pedro                                                                         |
 | ----------------- | ---------------------------------------------------------------------------------------------|
+| Feito Por         | Vinicius Alves Pedro                                                                         |
 | Atores            | Comprador.                                                                                   |
 | Sumário           | Realiza solicitação de produtos.                                                             |
 | Pré-Condições     | O sistema deve exibir a busca por mercados próximos, e por produtos desejados pelo comprador.|
