@@ -1,5 +1,5 @@
 |                   | CSU001 - Solicitar Pedido                                                                    |
-| Feito Por          | Vinicius Alves Pedro                                                                         |
+| Feito Por         | Vinicius Alves Pedro                                                                         |
 | ----------------- | ---------------------------------------------------------------------------------------------|
 | Atores            | Comprador.                                                                                   |
 | Sumário           | Realiza solicitação de produtos.                                                             |
