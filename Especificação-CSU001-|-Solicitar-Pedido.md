@@ -1,4 +1,4 @@
-|                   | CSU002 - Pedido de Compra                                                     |
+|                   | CSU001 - Solicitar Pedido                                                    |
 | ----------------- | ----------------------------------------------------------------------------- |
 | Atores            | Comprador.                                                          |
 | Sumário           | Realiza solicitação de produtos.                                                  |
