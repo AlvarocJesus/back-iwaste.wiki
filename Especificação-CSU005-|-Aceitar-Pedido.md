@@ -1,5 +1,6 @@
 |                   | CSU005 - Aceitar Pedido                                                       |
 | ----------------- | ----------------------------------------------------------------------------- |
+| Feito Por         | Vinicius Alves Pedro                                                          |
 | Atores            | Mercado.                                                                      |
 | Sumário           | Mercado aceita o pedido do comprador.                                         |
 | Pré-Requisitos    | Comprador ter efetuado um pedido.                                             |
