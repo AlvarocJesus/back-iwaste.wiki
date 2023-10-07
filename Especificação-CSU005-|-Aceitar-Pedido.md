@@ -1,4 +1,4 @@
-|                   | CSU004 - Aceitar Pedido                                                       |
+|                   | CSU005 - Aceitar Pedido                                                       |
 | ----------------- | ----------------------------------------------------------------------------- |
 | Atores            | Mercado.                                                                      |
 | Sumário           | Mercado aceita o pedido do comprador.                                         |
