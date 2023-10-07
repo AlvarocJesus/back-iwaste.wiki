@@ -11,13 +11,15 @@
 ```
 1. O comprador informa sua localização.
 2. O sistema exibe mercados próximos.
-3. O comprador busca pelos produtos desejados.
-4. O sistema exibe os produtos e a quantidade disponível. 
-5. O comprador confirma a compra.
+3. O comprador escolhe o mercado que irá solicitar os produtos.
+4. O comprador busca pelos produtos desejados.
+5. O sistema exibe os produtos e a quantidade disponível. 
+6. O comprador seleciona os produtos e suas respectivas quantidades.
+7. O comprador confirma a compra.
 ```
 
 ## Fluxo de Exceção:
 ```
-5b. O comprador não confirma a compra.
-5b1. Retorna ao passo 3. do fluxo principal.
+7b. O comprador não confirma a compra.
+7b1. Retorna ao passo 4. do fluxo principal.
 ```
