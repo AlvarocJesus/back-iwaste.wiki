@@ -1,7 +1,8 @@
 |                   | CSU004 - Disponibilizar Catálogo dos Produtos                                 |
 | ----------------- | ----------------------------------------------------------------------------- |
+| Feito por         | Álvaro Coelho Jesus                                                           |
 | Atores            | Mercado.                                                                      |
-| Sumário           | Mercado informa quais produtos estarão disponíveis.                             |
+| Sumário           | Mercado informa quais produtos estarão disponíveis.                           |
 | Pré-Requisitos    | Não existe Pré-Requisitos.                                                    |
 | Pós Condições     | Não existe Pós Condições.                                                     |
 | Ponto de Inclusão | Não existe ponto de inclusão.                                                 |
