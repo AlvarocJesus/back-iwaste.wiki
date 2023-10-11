@@ -3,24 +3,28 @@
 | Feito Por         | Vinicius Alves Pedro                                                                         |
 | Atores            | Comprador.                                                                                   |
 | Sumário           | Realiza solicitação de produtos.                                                             |
-| Pré-Condições     | O sistema deve exibir a busca por mercados próximos, e por produtos desejados pelo comprador.|
+| Pré-Condições     | Não há Pré-Condições|
 | Pós Condições     | O sistema armazena os dados da compra.                                                       |
 | Ponto de Inclusão | Não existe ponto de inclusão.                                                                |
 | Ponto de Extensão | Não existe ponto de extensão.                                                                |
 
 ## Fluxo Principal:
 ```
-1. O comprador informa sua localização.
-2. O sistema exibe mercados próximos.
-3. O comprador escolhe o mercado que irá solicitar os produtos.
-4. O comprador busca pelos produtos desejados.
-5. O sistema exibe os produtos e a quantidade disponível. 
-6. O comprador seleciona os produtos e suas respectivas quantidades.
-7. O comprador confirma a compra.
+1. O comprador solicita os mercados próximos a uma localização desejada.
+2. O sistema exibe os mercados próximos.
+3. O comprador seleciona um mercado.
+4. O sistema exibe a lista de produtos do mercado.
+5. O comprador seleciona os produtos desejados.
+6. O sistema exibe o detalhamento do produto.
+7. O comprador seleciona o produto e sua respectiva quantidade.
+8. O sistema exibe a lista de produtos selecionados pelo comprador.
+9. O comprador confirma a lista de produtos selecionados.
+10. O sistema exibe os detalhes do pedido.
+11. O comprador confirma o pedido.
 ```
 
-## Fluxo de Exceção:
+## Fluxo Alternativo:
 ```
-7b. O comprador não confirma a compra.
-7b1. Retorna ao passo 4. do fluxo principal.
+9b. O comprador não confirma a lista de produtos selecionados.
+9b1. Retorna ao passo 4. do fluxo principal.
 ```
