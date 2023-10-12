@@ -5,8 +5,6 @@
 | Sumário           | Mercado aceita o pedido do comprador.                                         |
 | Pré-Requisitos    | Comprador ter efetuado um pedido.                                             |
 | Pós Condições     | Não existe Pós Condições.                                                     |
-| Ponto de Inclusão | Não existe ponto de inclusão.                                                 |
-| Ponto de Extensão | Não existe ponto de extensão                                                  |
 
 ## Fluxo Principal:
 ```
