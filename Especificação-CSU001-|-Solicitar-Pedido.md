@@ -1,10 +1,10 @@
 |                   | CSU001 - Solicitar Pedido                                                                    |
 | ----------------- | ---------------------------------------------------------------------------------------------|
 | Feito Por         | Vinicius Alves Pedro                                                                         |
-| Atores            | Comprador.                                                                                   |
-| Sumário           | Realiza solicitação de produtos.                                                             |
+| Atores            | Comprador, Gateway de Pagamento.                                                             |
+| Sumário           | Comprador realiza sua solicitação de produtos.                                               |
 | Pré-Condições     | Não há Pré-Condições                                                                         |
-| Pós Condições     | O sistema registra a compra.                                                                 |
+| Pós Condições     | O sistema registra o pedido do comprador.                                                    |
 
 ## Fluxo Principal:
 ```
@@ -19,10 +19,9 @@
 9. O comprador confirma os produtos no carrinho.
 10. O sistema exibe os detalhes do pedido, sendo estes: Localização de entrega; Produtos; e Valor da Compra.
 11. O comprador confirma a compra efetuando o pagamento.
-12. O sistema registra o pedido, e notifica o comprador de que foi registrado.
-13. O sistema envia os dados de pagamento ao Gateway de pagamento.
-14. O pagamento é aprovado pelo Gateway de pagamento.
-15. O sistema envia a solicitação de pedido ao mercado.
+12. O sistema envia os dados de pagamento ao Gateway de pagamento.
+13. O pagamento é aprovado pelo Gateway de pagamento.
+14. 12. O sistema notifica o comprador de que o pedido foi registrado.
 ```
 
 ## Fluxo Alternativo:
