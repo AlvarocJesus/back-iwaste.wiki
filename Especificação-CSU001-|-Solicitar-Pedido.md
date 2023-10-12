@@ -26,6 +26,6 @@
 
 ## Fluxo Alternativo:
 ```
-9b. O comprador não confirma a lista de produtos selecionados.
-9b1. Retorna ao passo 4. do fluxo principal.
+8b. O comprador deseja continuar comprando.
+8b1. Retorna ao passo 4. do fluxo principal.
 ```
