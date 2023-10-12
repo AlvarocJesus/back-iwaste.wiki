@@ -20,11 +20,11 @@
 
 ***
 
-- [Especificação CSU001](https://github.com/AlvarocJesus/back-iwaste/wiki/Especifica%C3%A7%C3%A3o-CSU001-%7C-Solicitar-Pedido)
-- [Especificação CSU002](https://github.com/AlvarocJesus/back-iwaste/wiki/Especifica%C3%A7%C3%A3o-CSU002-%7C-Acompanhar-pedido)
-- [Especificação CSU003](https://github.com/AlvarocJesus/back-iwaste/wiki/Especifica%C3%A7%C3%A3o-CSU003-%7C-Efetuar-pagamento-do-pedido)
-- [Especificação CSU004](https://github.com/AlvarocJesus/back-iwaste/wiki/Especifica%C3%A7%C3%A3o-CSU004-%7C-Disponibilizar-Cat%C3%A1logo-dos-Produtos)
-- [Especificação CSU005](https://github.com/AlvarocJesus/back-iwaste/wiki/Especifica%C3%A7%C3%A3o-CSU005-%7C-Aceitar-Pedido)
-- [Especificação CSU006](https://github.com/AlvarocJesus/back-iwaste/wiki/Especifica%C3%A7%C3%A3o-CSU006-%7C-Registrar-produtos-do-pedido)
+- [Especificação CSU001 | Solicitar Pedido](https://github.com/AlvarocJesus/back-iwaste/wiki/Especifica%C3%A7%C3%A3o-CSU001-%7C-Solicitar-Pedido)
+- [Especificação CSU002 | Acompanhar pedido](https://github.com/AlvarocJesus/back-iwaste/wiki/Especifica%C3%A7%C3%A3o-CSU002-%7C-Acompanhar-pedido)
+- [Especificação CSU003 | Efetuar pagamento do pedido](https://github.com/AlvarocJesus/back-iwaste/wiki/Especifica%C3%A7%C3%A3o-CSU003-%7C-Efetuar-pagamento-do-pedido)
+- [Especificação CSU004 | Disponibilizar Catálogo dos Produtos](https://github.com/AlvarocJesus/back-iwaste/wiki/Especifica%C3%A7%C3%A3o-CSU004-%7C-Disponibilizar-Cat%C3%A1logo-dos-Produtos)
+- [Especificação CSU005 | Aceitar Pedido](https://github.com/AlvarocJesus/back-iwaste/wiki/Especifica%C3%A7%C3%A3o-CSU005-%7C-Aceitar-Pedido)
+- [Especificação CSU006 | Registrar produtos do pedido](https://github.com/AlvarocJesus/back-iwaste/wiki/Especifica%C3%A7%C3%A3o-CSU006-%7C-Registrar-produtos-do-pedido)
 
 ***
