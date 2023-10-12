@@ -5,8 +5,6 @@
 | Sumário           | Comprador conclui o pagamento do pedido.                                      |
 | Pré-Requisitos    | Não existe Pré-Requisitos.                                                    |
 | Pós Condições     | Não existe Pós Condições.                                                     |
-| Ponto de Inclusão | Não existe ponto de inclusão.                                                 |
-| Ponto de Extensão | Não existe ponto de extensão                                                  |
 
 ## Fluxo Principal:
 ```
