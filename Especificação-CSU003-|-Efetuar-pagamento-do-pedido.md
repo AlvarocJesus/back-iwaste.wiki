@@ -3,7 +3,7 @@
 | Feito Por         | Vinicius Alves Pedro                                                          |
 | Atores            | Comprador, Gateway de Pagamento.                                              |
 | Sumário           | Comprador conclui o pagamento do pedido.                                      |
-| Pré-Requisitos    | Não existe Pré-Requisitos.                                                    |
+| Pré-Requisitos    | Comprador ter efetuado um pedido.                                             |
 | Pós Condições     | Não existe Pós Condições.                                                     |
 
 ## Fluxo Principal:
