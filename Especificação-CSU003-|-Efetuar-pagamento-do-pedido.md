@@ -8,8 +8,6 @@
 
 ## Fluxo Principal:
 ```
-1. Após confirmar o pedido, o sistema exibe a forma de pagamento padrão.
-2. O comprador seleciona a forma de pagamento.
 3. O sistema envia os dados para o Gateway de pagamento.
 4. O pagamento é aprovado pelo Gateway de pagamento.
 5. O sistema envia o pedido para o mercado.
