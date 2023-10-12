@@ -5,8 +5,6 @@
 | Sumário           | Realiza solicitação de produtos.                                                             |
 | Pré-Condições     | Não há Pré-Condições|
 | Pós Condições     | O sistema armazena os dados da compra.                                                       |
-| Ponto de Inclusão | Não existe ponto de inclusão.                                                                |
-| Ponto de Extensão | Não existe ponto de extensão.                                                                |
 
 ## Fluxo Principal:
 ```
