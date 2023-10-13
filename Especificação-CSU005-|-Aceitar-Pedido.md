@@ -1,29 +1,32 @@
-|                   | CSU005 - Aceitar Pedido                                                       |
+|                   | CSU004 - Aceitar Pedido                                                       |
 | ----------------- | ----------------------------------------------------------------------------- |
 | Feito Por         | Vinicius Alves Pedro                                                          |
 | Atores            | Mercado.                                                                      |
 | Sumário           | Mercado aceita o pedido do comprador.                                         |
 | Pré-Requisitos    | Comprador ter efetuado um pedido.                                             |
-| Pós Condições     | Não existe Pós Condições.                                                     |
+| Pós Condições     | Sistema registra o status do pedido.                                          |
 
 ## Fluxo Principal:
 ```
-1. Mercado recebe pedido do comprador.
-2. Analisa a lista de produtos do pedido.
-3. Mercado confirma o pedido.
-4. Mercado altera o status para "Pedido para separação"
+1. O Mercado solicita lista de pedidos a serem aceitos. 
+2. O Sistema exibe lista de pedidos a serem aceitos.
+3. O Mercado solicita detalhes de um pedido.
+4. O Sistema exibe: Local a ser entregue, data e hora do pedido, produtos e suas respectivas quantidades.
+5. O Mercado confirma pedido.
+6. O sistema notifica o mercado que o status do pedido foi registrado.
 ```
 
 ## Fluxo alternativo:
 ```
-2b. Produtos da lista de pedido faltando no estoque do mercado.
-2b1. Mercado entra em contato com o comprador para uma negociação
-3b. Retorna a etapa 3 do fluxo principal.
+5b. O Mercado solicita negociação com o comprador.
+5b1. O Sistema solicita mensagem do Mercado a enviar ao comprador. 
+5b2. O Mercado descreve sua negociação.
+5b3. O Sistema notifica o Mercado que a solicitação de negociação foi enviada.
+5b4. Retorna ao passo 3 do Fluxo Principal.
 ```
 
 ## Fluxo exceção:
 ```
-2b. Mercado sem os produtos da lista do pedido.
-3b. Mercado recusa o pedido do comprador.
-3b1. Sistema notifica o comprador que seu pedido foi recusado.
+5b. O Mercado não confirma o pedido.
+5b1. Retorna ao passo 6 do Fluxo Principal.
 ```
