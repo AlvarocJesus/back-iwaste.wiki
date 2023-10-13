@@ -1,1 +1,1 @@
-![](https://github.com/AlvarocJesus/back-iwaste/blob/master/.github/assets/csu_final.drawio.png)
+![](https://github.com/AlvarocJesus/back-iwaste/blob/master/.github/assets/CSU1_5.drawio.png?raw=true)
