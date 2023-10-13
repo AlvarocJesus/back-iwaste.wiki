@@ -10,7 +10,8 @@
 
 ## Fluxo Principal:
 ```
-1. Após a aprovação do pagamento do pedido, o mesmo é enviado para o mercado, com o status de aguardando aprovação do pedido
+1. Após a aprovação do pagamento do pedido
+2. Sistema envia o pedido para o mercado, com o status de aguardando aprovação do pedido
 2. O comprador acompanha a atualização do status do seu pedido
 3. Após o mercado atualizar o status para "pedido enviado para entrega"
 4. Iwaste notifica o comprador que o pedido foi saiu para a entrega.
