@@ -21,7 +21,7 @@
 11. O comprador confirma a compra efetuando o pagamento.
 12. O sistema envia os dados de pagamento ao Gateway de pagamento.
 13. O pagamento é aprovado pelo Gateway de pagamento.
-14. 12. O sistema notifica o comprador de que o pedido foi registrado.
+14. O sistema notifica o comprador de que o pedido foi registrado.
 ```
 
 ## Fluxo Alternativo:
