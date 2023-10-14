@@ -17,12 +17,6 @@
 6. O Sistema notifica o mercado que o produto foi incrementado ao catálogo.
 ```
 
-### Fluxo Alternativo:
-
-```
-
-```
-
 ## Fluxo exceção:
 
 ```
