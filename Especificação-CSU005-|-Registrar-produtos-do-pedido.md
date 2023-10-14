@@ -4,7 +4,7 @@
 | Atores         | Mercado.                                                           |
 | Sumário        | Mercado registra os produtos do pedido.                            |
 | Pré-Requisitos | Pedido ter sido aceito pelo mercado.                               |
-| Pós Condições  | Sistema registra que o pedido está com status de saiu para entrega |
+| Pós Condições  | Sistema registra que o pedido está com status de saiu para entrega.|
 
 ## Fluxo Principal
 
