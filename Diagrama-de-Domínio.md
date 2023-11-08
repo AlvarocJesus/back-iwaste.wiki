@@ -1,4 +1,4 @@
-##Diagrama de Domínio
+![Diagrama de Domínio](https://github.com/AlvarocJesus/back-iwaste/blob/master/.github/assets/dominio1.png)
 
 
 
