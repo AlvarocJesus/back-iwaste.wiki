@@ -27,3 +27,4 @@
 - [Especificação CSU005 | Registrar produtos do pedido](https://github.com/AlvarocJesus/back-iwaste/wiki/Especifica%C3%A7%C3%A3o-CSU006-%7C-Registrar-produtos-do-pedido)
 
 ***
+- [Diagrama de Dominio](https://github.com/AlvarocJesus/back-iwaste/wiki/Diagrama-de-Dom%C3%ADnio)
