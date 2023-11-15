@@ -32,6 +32,6 @@
 
 ***
 
--[Sequencia dos Casos de Uso](https://github.com/AlvarocJesus/back-iwaste/wiki/Sequencia-dos-Casos-de-Uso)
+- [Sequencia dos Casos de Uso](https://github.com/AlvarocJesus/back-iwaste/wiki/Sequencia-dos-Casos-de-Uso)
 
 ***
