@@ -1,4 +1,10 @@
-![](https://github.com/AlvarocJesus/back-iwaste/blob/master/.github/assets/CSU1_5.drawio.png?raw=true)
-<br>Autor: Álvaro Coelho Jesus<br><br>
-![](https://github.com/AlvarocJesus/back-iwaste/blob/master/.github/assets/CSU1_5.drawio.png?raw=true)
+![](https://github.com/AlvarocJesus/back-iwaste/blob/master/.github/assets/CSU1.png)
 <br>Autor: Vinicius Alves Pedro<br><br>
+![](https://github.com/AlvarocJesus/back-iwaste/blob/master/.github/assets/CSU2.png)
+<br>Autor: Álvaro Coelho Jesus<br><br>
+![](https://github.com/AlvarocJesus/back-iwaste/blob/master/.github/assets/CSU3.png)
+<br>Autor: Álvaro Coelho Jesus<br><br>
+![](https://github.com/AlvarocJesus/back-iwaste/blob/master/.github/assets/CSU4.png)
+<br>Autor: Vinicius Alves Pedro<br><br>
+![](https://github.com/AlvarocJesus/back-iwaste/blob/master/.github/assets/CSU5.png)
+<br>Autor: Álvaro Coelho Jesus
