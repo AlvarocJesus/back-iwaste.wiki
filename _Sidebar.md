@@ -31,3 +31,7 @@
 - [Diagrama de Dominio](https://github.com/AlvarocJesus/back-iwaste/wiki/Diagrama-de-Dom%C3%ADnio)
 
 ***
+
+-[Sequencia dos Casos de Uso](https://github.com/AlvarocJesus/back-iwaste/wiki/Sequencia-dos-Casos-de-Uso)
+
+***
