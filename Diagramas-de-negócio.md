@@ -12,4 +12,4 @@ Mercado deseja se cadastrar na plataforma<br>
 
 # Catálogo de produtos do mercado
 Mercado deseja catalogar seus produtos na plataforma<br>
-![](https://github.com/AlvarocJesus/back-iwaste/blob/master/.github/assets/Cadastro_Produto_1.png)
+![](https://github.com/AlvarocJesus/back-iwaste/blob/master/.github/assets/CatalogoDeProdutos.png)
