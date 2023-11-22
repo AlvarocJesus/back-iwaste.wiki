@@ -1,4 +1,4 @@
-![](https://github.com/AlvarocJesus/back-iwaste/blob/master/.github/assets/CSU1.png)
+![](https://github.com/AlvarocJesus/back-iwaste/blob/master/.github/assets/final_eng_software-CSU01.drawio.png)
 <br>Autor: Vinicius Alves Pedro<br><br>
 ![](https://github.com/AlvarocJesus/back-iwaste/blob/master/.github/assets/CSU2.png)
 <br>Autor: Álvaro Coelho Jesus<br><br>
